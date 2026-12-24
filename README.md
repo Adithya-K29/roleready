@@ -1,4 +1,4 @@
-# LinkedIn & Job-Seeker Optimizer
+# RoleReady
 
 An evidence-led AI skill that helps candidates improve LinkedIn positioning, resumes and job-search readiness without manufacturing experience or achievements.
 
