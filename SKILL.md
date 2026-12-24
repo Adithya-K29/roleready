@@ -3,7 +3,7 @@ name: # RoleReady
 description: Evidence-led LinkedIn and resume optimisation. Accepts a candidate's current CV regardless of its uploaded filename and 5–8 candidate-selected job descriptions for a full target-role audit. Produces role-specific, candidate-verified profile copy and PDF resumes without inventing claims.
 ---
 
-# LinkedIn & Job-Seeker Optimizer
+# RoleReady
 
 ## Mission and non-negotiables
 
